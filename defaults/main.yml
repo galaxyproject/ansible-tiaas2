@@ -49,6 +49,10 @@ tiaas_tiaas_db_host: "/var/run/postgresql/"
 tiaas_tiaas_db_port: ""
 
 tiaas_show_username: false
+# Show the training status page only to Galaxy users logged in with the
+# e-mail of the training request, or one listed in tiaas_status_admin_emails.
+tiaas_status_require_login: false
+tiaas_status_admin_emails: []
 tiaas_send_email_to_requester: false
 tiaas_late_request_prevention_days: 10
 
